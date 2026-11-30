@@ -516,6 +516,85 @@
       border-color: rgba(111, 66, 193, 0.6);
     }
 
+    /* AI Advertisement Plan Tabs */
+    .plan-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .plan-tab {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.1rem;
+      color: #eee;
+      background: rgba(13, 13, 43, 0.6);
+      border: 1px solid rgba(111, 66, 193, 0.4);
+      border-radius: 8px;
+      padding: 12px 36px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .plan-tab:hover {
+      border-color: rgba(111, 66, 193, 0.8);
+      transform: translateY(-3px);
+    }
+
+    .plan-tab.active {
+      background: rgba(111, 66, 193, 0.3);
+      border-color: #6f42c1;
+      color: #9deafa;
+      box-shadow: var(--neon-glow);
+    }
+
+    /* AI Advertisement Service Box */
+    .pricing-card {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 30px;
+      background: rgba(13, 13, 43, 0.6);
+      transition: all 0.3s ease;
+    }
+
+    .pricing-card .form-check-input {
+      width: 1.2em;
+      height: 1.2em;
+      margin-top: 0.2em;
+      accent-color: #6f42c1;
+      cursor: pointer;
+    }
+
+    .pricing-title {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.5rem;
+      color: #9deafa;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .pricing-details {
+      list-style: none;
+      padding-left: 0;
+      margin: 20px 0 0;
+    }
+
+    .pricing-details li {
+      margin-bottom: 15px;
+    }
+
+    .pricing-details .form-check {
+      margin: 8px 0 8px 10px;
+    }
+
+    .pricing-note {
+      text-align: center;
+      font-style: italic;
+      color: rgba(238, 238, 238, 0.8);
+      margin: 10px 0 30px;
+    }
+
     /* Form Enhancements */
     .form-control {
       background: rgba(13, 13, 43, 0.6);
@@ -827,8 +906,9 @@
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#impact">Projected Growth</a></li>
+          <li class="nav-item"><a class="nav-link" href="#impact">How this works</a></li>
           <li class="nav-item"><a class="nav-link" href="#education">Education & Training</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ai-ads">AI Advertisement</a></li>
           <li class="nav-item"><a class="nav-link" href="#inquiry">Inquiry</a></li>
         </ul>
       </div>
@@ -863,11 +943,13 @@
   <!-- About Section -->
   <section id="about" class="section reveal cyber-box">
     <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <p>Welcome to Bit Blueprint! We support your buisnesses digital needs by building customized, high performance websites or applications that bring growth and engagement to your ideas. With over 50 fully functional websites, we offer powerful, fully customized solutions at a competitive price compared to other platforms.</p>
-      <p>I've helped many clients transition from basic website builders like Wix and Shopify to fully customized websites giving them greater control, improved performance, and long term cost savings by eliminating unnecessary platform fees. These custom solutions are designed to better reflect their brand, improve user experience, and attract more clientele through faster load times, stronger SEO, and conversion focused layouts.</p>
-      <p>With a Bachelor's degree in Computer Science and hands on expertise in HTML5, CSS3, JavaScript, Bootstrap, Chart.js, and more coding languages, I blend deep technical knowledge with modern design principles which will deliver you a stunning website for a great price.</p>
-    </div>
+      <h2 class="section-title">About Bits & Blueprints</h2>
+      <p>Bits & Blueprints started with a simple belief: every business deserves a digital presence that reflects the quality of what it offers. I saw an opportunity to combine my passion for technology and design with helping business owners bring their ideas to life. What began with building websites grew into a commitment to creating digital experiences that help businesses establish credibility, connect with customers, and support their growth.</p>
+<p>I understand how much time, effort, and dedication goes into building a business—and how important it is for your online presence to represent that work. Your website is often a customer's first introduction to your brand. It should communicate your value, build confidence, and make the next step easy, whether that means purchasing a product, booking a service, or reaching out. At Bits & Blueprints, those goals guide every design and development decision.</p>
+<p>With over 50 fully functional websites built, I create customized websites and applications around each client's brand, audience, and everyday needs. From online stores and business websites to interactive applications, my approach combines thoughtful design, mobile-friendly layouts, fast performance, and clear navigation. Each project is built to help visitors understand what you offer and give them a clear reason to choose your business.</p>
+<p>I've also helped clients move beyond their existing website builders when they needed more flexibility, specialized features, or greater control over their digital presence. By understanding what works, what feels limiting, and what the business needs next, I develop solutions that better support its goals. That can include custom functionality, useful integrations, and opportunities to reduce unnecessary recurring costs, depending on the project's requirements.</p>
+<p>Backed by a Bachelor's degree in Computer Science and hands-on experience with HTML5, CSS3, JavaScript, Bootstrap, Chart.js, and other development tools, I bring technical knowledge and personal attention to every project. Beyond websites and applications, I also offer AI video ads to help businesses showcase their products and services across social media. My goal is to make a professional digital presence accessible, effective, and ready to grow with your business.</p>
+</div>
   </section>
 
   <!-- Experience Section -->
@@ -888,58 +970,38 @@
     </div>
   </section>
 
-  <!-- Why pick me section -->
+  <!-- How This Works Section -->
   <section id="impact" class="section reveal">
     <div class="container">
-      <h2 class="section-title">Reasoning</h2>
+      <h2 class="section-title">How This Works</h2>
+      <h3 class="section-subtitle">Your Vision. Custom Digital Presence. More Possibilities.</h3>
+      <p>Turn your idea into a website, app, or digital tool that helps your business grow. Whether you're selling products, offering services, or launching something new, I build solutions that make it easier for customers to discover your brand and take action.</p>
       <div class="chart-container">
         <ul>
-          <li><strong>True Expertise and Strategic Thinking</strong>
-            You bring a depth of knowledge in design principles, user experience (UX), user interface (UI), web development best practices, and crucial security measures like WAF configuration, which a template simply can't offer. You understand how to create a website that not only looks good but also achieves specific business goals securely.
+          <li><strong>Built Around Your Business</strong>
+            Get a design and experience shaped around your brand, your customers, and your goals—from an online storefront to a custom app.
           </li>
-          <li><strong>Tailored Solutions, Not Just Templates</strong>
-            Unlike the limitations of pre-designed templates, you create a website specifically tailored to the client's brand identity, target audience, unique needs, and security requirements. This includes implementing a WAF that is configured precisely for their application.
+          <li><strong>Features That Make Business Easier</strong>
+            Accept payments, manage bookings, connect with customers, or simplify everyday tasks with features and integrations that fit how you work.
           </li>
-          <li><strong>Custom Functionality and Integration</strong>
-            Template platforms often have limitations in terms of advanced features and integrations, especially when it comes to sophisticated security tools like a WAF with custom rulesets. You can develop custom functionalities and seamlessly integrate the website with CRMs, e-commerce platforms, marketing automation tools, and robust security infrastructure.
+          <li><strong>Designed to Turn Visitors Into Customers</strong>
+            Give people a clear path from discovering your business to making a purchase, scheduling a service, or reaching out—with intuitive navigation and a polished mobile experience.
           </li>
-          <li><strong>Performance Optimization and Security Hardening</strong>
-            You can optimize the website's code, images, and structure for faster loading speeds and better performance across different devices while also implementing security best practices and configuring the WAF to mitigate potential threats. This is crucial for user experience, search engine rankings, and website safety.
+          <li><strong>Performance and Security Built In</strong>
+            Keep customers moving with responsive pages, reliable functionality, and security measures tailored to your project.
           </li>
-          <li><strong>Scalability and Future-Proofing</strong>
-            A custom-built website is designed with scalability in mind. As the client's business grows and their needs evolve, the website can be adapted and expanded with ongoing security considerations and WAF adjustments without the constraints of a template's architecture.
+          <li><strong>Room to Grow</strong>
+            Start with the features you need today and expand as your business evolves, with support and maintenance options to keep things running smoothly.
           </li>
-          <li><strong>Web Application Firewall (WAF) Implementation</strong>
-            This is a significant advantage. You can implement and configure a WAF specifically tailored to the client's website and its potential vulnerabilities. This provides a crucial layer of defense against common web exploits like SQL injection, cross-site scripting (XSS), and DDoS attacks.
-          </li>
-          
-          <h3 class="section-subtitle">Ownership and Professionalism</h3>
-          
-          <li><strong>Complete Ownership and Control</strong>
-            With your services, the client owns their website and all its assets outright, including the configuration and control over their security measures like the WAF. They aren't locked into a specific platform's ecosystem.
-          </li>
-          <li><strong>No Watermarks or Platform Branding</strong>
-            A professionally designed website won't have any unwanted watermarks or branding from a website builder, ensuring a polished and credible online presence that is also more secure due to your expert implementation of security measures.
-          </li>
-          <li><strong>Professional Credibility and Trust</strong>
-            A unique, well-designed, and secure website created by a professional instills more trust and credibility in potential customers compared to a site that looks like it was built with a generic template.
-          </li>
-          <li><strong>Dedicated Support and Maintenance</strong>
-            You offer ongoing support, maintenance, and updates, including monitoring and fine-tuning the WAF to address emerging threats, ensuring the website remains secure, functional, and up-to-date.
-          </li>
-          
-          <h3 class="section-subtitle">Beyond the Basics</h3>
-          
-          <li><strong>SEO Optimization from the Ground Up</strong>
-            You can implement search engine optimization (SEO) best practices from the initial design and development stages, making it easier for the client to rank higher in search results and attract organic traffic while ensuring that SEO efforts don't create security vulnerabilities.
-          </li>
-          <li><strong>Accessibility Considerations</strong>
-            You can build websites with accessibility in mind, ensuring they are usable by people with disabilities while also adhering to secure coding practices that minimize potential security risks.
-          </li>
-          <li><strong>Unique Design Elements and Branding</strong>
-            You can incorporate unique design elements and reinforce the client's branding consistently throughout the website, creating a memorable and cohesive online experience that is built on a secure foundation with a properly configured WAF.
+          <li><strong>Bring Your Brand to Life With AI Ads</strong>
+            Pair your website or app with attention-grabbing AI video ads that showcase your products and give customers a reason to visit.
           </li>
         </ul>
+      </div>
+      <div class="text-center">
+        <h3 class="section-subtitle">Have an Idea? Let's Build It.</h3>
+        <p>Tell me what you want to create, and I'll help you turn it into a digital solution for your business.</p>
+        <a href="#inquiry" class="btn btn-primary">Start Your Project</a>
       </div>
     </div>
   </section>
@@ -958,6 +1020,30 @@
         <li>CEH Prep – EC-Council Ethical Hacking</li>
         <li>SC-300 Microsoft Identity and Access Administrator – Microsoft</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- AI Advertisement Section -->
+  <section id="ai-ads" class="section reveal cyber-box">
+    <div class="container">
+      <h2 class="section-title">AI Advertisement</h2>
+      <p>Grow your brand's reach with short-form, AI-generated video ads built for social media. Each plan includes scripting, AI video generation, and delivery of scroll-stopping 3–5 second clips, published on a recurring weekly schedule so your business stays visible.</p>
+      <form id="ai-ads-form">
+        <h3 class="section-subtitle">Select a plan</h3>
+        <div class="plan-tabs" role="tablist" aria-label="AI Advertisement plans">
+          <button type="button" class="plan-tab" id="tab-starter" data-plan="starter" role="tab" aria-selected="false" aria-controls="plan-service-box">Starter</button>
+          <button type="button" class="plan-tab" id="tab-brand" data-plan="brand" role="tab" aria-selected="false" aria-controls="plan-service-box">Brand</button>
+        </div>
+        <input type="hidden" name="ai-ads-plan" id="ai-ads-plan-input">
+        <div class="pricing-card neon-border" id="plan-service-box" role="tabpanel" aria-live="polite">
+          <h4 class="pricing-title" id="plan-service-title"></h4>
+          <div id="plan-service-content"></div>
+        </div>
+        <p class="pricing-note">One social media platform is included. Each additional platform costs $10 per billing period.</p>
+        <div class="text-center">
+          <a href="#inquiry" class="btn btn-primary">Request AI Advertisement</a>
+        </div>
+      </form>
     </div>
   </section>
 
@@ -1333,6 +1419,67 @@
               alert('❌ Inquiry failed.');
             });
         });
+      }
+
+      // AI Advertisement plan tabs
+      const planDetails = {
+        starter: {
+          label: 'Starter',
+          html: `
+            <ul class="pricing-details">
+              <li><strong>Videos and length:</strong> 2 videos per week, 3–5 seconds each</li>
+              <li><strong>Payment:</strong> $20 per week</li>
+            </ul>`
+        },
+        brand: {
+          label: 'Brand',
+          html: `
+            <ul class="pricing-details">
+              <li><strong>Videos and length:</strong> 3 videos per week, 3–5 seconds each</li>
+              <li>
+                <strong>Payment:</strong> Choose one:
+                <div class="form-check mt-2">
+                  <input class="form-check-input" type="radio" name="brand-billing" id="brand-weekly" value="$60 per week" checked>
+                  <label class="form-check-label" for="brand-weekly">$60 per week</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="brand-billing" id="brand-monthly" value="$200 per month">
+                  <label class="form-check-label" for="brand-monthly">$200 per month</label>
+                </div>
+              </li>
+            </ul>`
+        }
+      };
+
+      const planTabs = document.querySelectorAll('.plan-tab');
+      const planTitleEl = document.getElementById('plan-service-title');
+      const planContentEl = document.getElementById('plan-service-content');
+      const planInput = document.getElementById('ai-ads-plan-input');
+
+      function selectPlan(planKey) {
+        const plan = planDetails[planKey];
+        if (!plan || !planTitleEl || !planContentEl) return;
+
+        planTitleEl.textContent = plan.label;
+        planContentEl.innerHTML = plan.html;
+        if (planInput) planInput.value = plan.label;
+
+        planTabs.forEach(tab => {
+          const isActive = tab.dataset.plan === planKey;
+          tab.classList.toggle('active', isActive);
+          tab.setAttribute('aria-selected', isActive);
+        });
+      }
+
+      planTabs.forEach(tab => {
+        tab.addEventListener('click', function() {
+          selectPlan(this.dataset.plan);
+        });
+      });
+
+      // Brand plan is selected by default
+      if (planTabs.length) {
+        selectPlan('brand');
       }
     });
   </script>
